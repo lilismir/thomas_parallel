@@ -274,7 +274,6 @@ tmax = comm.reduce(best, op=MPI.MAX, root=0)      # одно число — до
 #SBATCH --ntasks-per-node=28
 #SBATCH --hint=nomultithread
 #SBATCH --exclusive
-# запуск: mpiexec -n <p> --bind-to core --map-by ppr:28:node ./build/mpi <n>
 ```
  
 | Флаг | Назначение |
