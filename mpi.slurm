@@ -23,5 +23,4 @@ python3 bench.py --kind mpi \
     --sizes 1000000,10000000 \
     --py-sizes 1000000 \
     --reps 3 \
-    --mpirun "mpiexec -n {p} --map-by ppr:28:node --bind-to core" \
     --out results/mpi-cascade.csv

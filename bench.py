@@ -22,7 +22,7 @@ def main():
     ap.add_argument("--sizes", required=True, help="comma list of n for the C programs")
     ap.add_argument("--py-sizes", default="", help="comma list of n for mpi.py (kind=mpi)")
     ap.add_argument("--reps", type=int, default=5, help="repetitions inside a program; best time is kept")
-    ap.add_argument("--mpirun", default="mpiexec -n {p} --bind-to core --map-by core",
+    ap.add_argument("--mpirun", default="mpirun -n {p} --bind-to core --map-by core",
                     help="launcher template, {p} = number of ranks")
     ap.add_argument("--out", default=None, help="CSV file (default results/<kind>.csv)")
     args = ap.parse_args()
